@@ -18,6 +18,8 @@ ruhul islam (malteline comment)*/
   var name3=("mehedi");
   var name4=("roney");
   var name5=("saibul");
+  var size6=("Home");
+  print(size6);
   print(name);
   print(name3);
 
